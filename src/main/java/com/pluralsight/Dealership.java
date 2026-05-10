@@ -63,7 +63,7 @@ public class Dealership {
         return inventory;
     }
 
-    private static Vehicle getVehicle(String input) {
+    public static Vehicle getVehicle(String input) {
         String[] parts = input.split("\\|");
         int vin = Integer.parseInt(parts[0]);
         int year = Integer.parseInt(parts[1]);
